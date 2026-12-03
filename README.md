@@ -87,10 +87,6 @@ ip addr show vmbr2; ip addr show vmbr3
 
 Neither bridge showed an `inet6` line.
 
-> **Watch out**
-> - The space in `echo 1 >` matters. Written as `echo 1>`, the value `1` is never saved.
-> - A mistake in the `vmbr0` block can cut off access to the web interface.
-
 ## 4. pfSense virtual machine
 
 The **Netgate Installer** (AMD64 ISO) was downloaded through [pfsense.org/download](https://www.pfsense.org/download/) and uploaded under **local -> ISO Images**.
